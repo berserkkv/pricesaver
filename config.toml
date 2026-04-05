@@ -1,0 +1,12 @@
+[database]
+db_file = "test.db"
+
+[binance]
+symbol = "BTCUSDT"
+interval = "1h"
+limit = 1000
+
+[fetch]
+start_year = 2020
+start_month = 1
+start_day = 1
